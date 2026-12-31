@@ -1,0 +1,23 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/7vln/TV/refs/heads/master/output/epg/epg.gz"
+#EXTINF:-1 tvg-name="翡翠台" tvg-logo="翡翠台.png" group-title="🕘️更新时间",2026-12-31 18:30:42
+http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhjVrx4VBXL1DMD0nafP-a-k
+#EXTINF:-1 tvg-name="翡翠台" tvg-logo="翡翠台.png" group-title="📺翡翠台",翡翠台
+http://newtvsuper.com/play/sl3_vuhzClmRELuxF4twhjVrx4VBXL1DMD0nafP-a-k
+#EXTINF:-1 tvg-name="翡翠台" tvg-logo="翡翠台.png" group-title="📺翡翠台",翡翠台
+http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
+#EXTINF:-1 tvg-name="翡翠台" tvg-logo="翡翠台.png" group-title="📺翡翠台",翡翠台
+http://120.198.95.220:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&down=1
+#EXTINF:-1 tvg-name="翡翠台" tvg-logo="翡翠台.png" group-title="📺翡翠台",翡翠台
+http://49.234.31.101:7033/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-name="翡翠台" tvg-logo="翡翠台.png" group-title="📺翡翠台",翡翠台
+https://stream1.freetv.fun/b1128a129ebb9fd5ddde711ab565c82831400d80e5aa6aa9822e6c1b33ed95c5.m3u8
+#EXTINF:-1 tvg-name="翡翠台" tvg-logo="翡翠台.png" group-title="📺翡翠台",翡翠台
+http://cdn5.163189.xyz/163189/jade
+#EXTINF:-1 tvg-name="翡翠台" tvg-logo="翡翠台.png" group-title="📺翡翠台",翡翠台
+http://cdn5.163189.xyz/163189/fct2
+#EXTINF:-1 tvg-name="翡翠台" tvg-logo="翡翠台.png" group-title="📺翡翠台",翡翠台
+http://cdn5.163189.xyz/163189/fct
+#EXTINF:-1 tvg-name="翡翠台" tvg-logo="翡翠台.png" group-title="📺翡翠台",翡翠台
+http://cdn5.163189.xyz/163189/hlfct
+#EXTINF:-1 tvg-name="翡翠台" tvg-logo="翡翠台.png" group-title="📺翡翠台",翡翠台
+https://cdn.qd.je/163189.php?id=jade

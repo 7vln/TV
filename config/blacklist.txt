@@ -3,4 +3,3 @@
 /audio/
 bxtv.3a.ink
 newtvsuper.com
-163189/fct2

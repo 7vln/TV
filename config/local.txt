@@ -4,3 +4,7 @@
 # The local source list, one line per source, format: channel name, interface address
 # Support setting whitelist: add $! after the interface
 # If there are multiple local source files, you can create a local directory under the config directory for storage, supporting txt/m3u file formats
+
+翡翠台,http://r.jdshipin.com/qrfbg$!
+翡翠台,https://cdn3.indevs.in/stream/tvb/fct/$!
+翡翠台,http://cdn5.163189.xyz/163189/fct2$!

@@ -1,6 +1,9 @@
 🕘️更新时间,#genre#
-2026-12-31 21:38:53,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
+2026-12-31 21:58:13,http://r.jdshipin.com/qrfbg
 
 🌊港·澳·台,#genre#
+翡翠台,http://r.jdshipin.com/qrfbg
+翡翠台,https://cdn3.indevs.in/stream/tvb/fct/
+翡翠台,http://cdn5.163189.xyz/163189/fct2
 翡翠台,http://128.14.206.166/pull-f5.flive.douyincdn.com/live/jade.flv
 翡翠台,http://120.198.95.220:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&down=1

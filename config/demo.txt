@@ -1,2 +1,14 @@
-🌊港·澳·台,#genre#
+🌊TVB,#genre#
 翡翠台
+明珠台
+J2,bj2,j2,tvbj2
+娱乐新闻台,TVB 娱乐新闻台,無綫娛樂新聞台,TVB娛樂新聞台
+无线新闻台
+CCTV-1
+CCTV-2
+CCTV-3
+CCTV-4
+CCTV-5
+CCTV-6
+CCTV-8
+CCTV-9
